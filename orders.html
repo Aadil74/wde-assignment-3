@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Orders - MyStore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <h2>Your Orders</h2>
+        <p>Here is a list of your past orders.</p>
+        
+        <table class="order-table">
+            <thead>
+                <tr>
+                    <th>Order ID</th>
+                    <th>Date</th>
+                    <th>Item</th>
+                    <th>Total</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>#12345</td>
+                    <td>2025-10-28</td>
+                    <td>Wireless Mouse</td>
+                    <td>$49.99</td>
+                    <td>Delivered</td>
+                </tr>
+                <tr>
+                    <td>#12346</td>
+                    <td>2025-10-30</td>
+                    <td>Mechanical Keyboard</td>
+                    <td>$120.00</td>
+                    <td>Shipped</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+<style>
+    .order-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+    }
+    .order-table th, .order-table td {
+        border: 1px solid #ddd;
+        padding: 12px;
+        text-align: left;
+    }
+    .order-table th {
+        background-color: #f2f2f2;
+    }
+</style>
